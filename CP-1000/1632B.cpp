@@ -11,6 +11,11 @@ int main(){
     cin>>n;
     
     n--;
+      if (n == 0) {
+        cout << 0 << endl;
+        continue;
+    }
+
 
 long long msb = log2(n);
 long long nums= pow(2,msb)-1;
